@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开源仓库风险分析</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div><strong>开源仓库风险分析</strong><span>本地工作台</span></div></header>
+<main>
+<section aria-labelledby="formTitle" class="entry">
+<h1 id="formTitle">分析仓库</h1>
+<p class="intro">输入公开 GitHub 或 Gitee 仓库地址，生成中国政策风险报告和 OSS Compass 可持续性报告。</p>
+<form id="runForm">
+<label for="url">仓库地址</label>
+<div class="field"><input id="url" name="url" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://github.com/owner/repository" required><button id="start" class="primary">开始分析</button></div>
+<div class="example">试用仓库 <button type="button" id="example">openkylin/peony</button></div>
+</form>
+<div id="fileHelp" hidden>实时分析需要本地服务。请双击同目录的<a href="启动本地演示.cmd">启动本地演示.cmd</a>，或<a href="http://127.0.0.1:4173/">进入已启动的分析页</a>。</div>
+<div id="status" role="status" aria-live="polite" hidden><strong id="phase"></strong><span id="progress"></span></div>
+</section>
+<section id="results" hidden aria-labelledby="name">
+<header class="result-head"><div><div class="caption">分析结果</div><h2 id="name"></h2><div id="meta" class="meta"></div></div>
+<div class="downloads"><a id="mdDownload" hidden>下载报告</a><button id="jsonBtn">下载证据 JSON</button></div></header>
+<nav class="tabs" aria-label="报告视图"><button data-tab="geo">地缘政治风险</button><button data-tab="health">组件可持续性</button><button data-tab="inventory">组件清单</button></nav>
+<div id="content"></div>
+</section>
+</main>
+</body></html>

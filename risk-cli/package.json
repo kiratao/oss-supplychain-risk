@@ -1,0 +1,13 @@
+{
+  "name": "course-oss-risk-cli",
+  "version": "0.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@yarnpkg/lockfile": "1.1.0",
+    "fast-xml-parser": "5.12.1",
+    "smol-toml": "1.9.1"
+  }
+}

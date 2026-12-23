@@ -1,0 +1,28 @@
+{
+  "coverage": "首批三份公开公告的机构条目，用于原型筛查；后续公告及措施暂停、变更、解除尚需完整更新。",
+  "policies": [
+    {"title":"网络安全审查办法","url":"https://www.cac.gov.cn/2022-01/04/c_1642894602182845.htm","scope":"第十条涉及技术供应中断及来源多样性"},
+    {"title":"不可靠实体清单规定","url":"https://www.mofcom.gov.cn/dl/file/20211203230795.pdf","scope":"按公告所列对象和处理措施核对交易风险"},
+    {"title":"两用物项出口管制条例","url":"https://cms.exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/gzjgfxwj/202410/1057.html","scope":"按具体物项及最终用途判断适用性"}
+  ],
+  "announcements": [
+    {
+      "id":"MOFCOM-UE-2025-8","list":"不可靠实体清单","issued":"2025-04-09","effective":"2025-04-10T12:01:00+08:00",
+      "url":"https://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202504/1134.html",
+      "measure":"涉及中国的进出口和新增投资限制","status":"待核对后续公告",
+      "entities":[["护盾人工智能公司","Shield AI,Inc."],["内华达山脉公司","Sierra Nevada Corporation"],["赛博勒克斯公司","Cyberlux Corporation"],["边缘自治运营公司","Edge Autonomy Operations LLC"],["Group W公司","Group W"],["哈德森技术公司","Hudson Technologies Co."]]
+    },
+    {
+      "id":"MOFCOM-EC-2026-11","list":"出口管制管控名单","issued":"2026-02-24","effective":"2026-02-24",
+      "url":"https://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202602/1209.html",
+      "measure":"两用物项出口及特定原产物项转移限制，特殊情况可申请","status":"待核对后续公告",
+      "entities":[["三菱造船株式会社","Mitsubishi Heavy Industries Shipbuilding Co."],["三菱重工航空发动机株式会社","Mitsubishi Heavy Industries Aero Engines, Ltd."],["三菱重工海洋机械株式会社","Mitsubishi Heavy Industries Marine Machinery & Equipment Co., Ltd."],["三菱重工发动机与涡轮增压器株式会社","Mitsubishi Heavy Industries Engine & Turbocharger, Ltd."],["三菱重工海事系统株式会社","Mitsubishi Heavy Industries Maritime Systems, Ltd."],["川崎重工航空宇宙系统公司","Kawasaki Heavy Industries Aerospace Systems Company"],["川重岐阜工程株式会社","KAWAJU Gifu Engineering Co., Ltd."],["富士通防卫与国家安全株式会社","Fujitsu Defense & National Security, Ltd."],["IHI原动机株式会社","IHI Power Systems Co., Ltd."],["IHI主要金属株式会社","IHI Master Metal Co., Ltd."],["IHI喷气机服务株式会社","IHI Jet Service Co., Ltd."],["IHI宇航株式会社","IHI Aerospace Co., Ltd."],["IHI航空制造株式会社","IHI Aero Manufacturing Co., Ltd."],["IHI宇航工程株式会社","IHI Aerospace Engineering Co., Ltd."],["日本电气网络传感器株式会社","NEC Network and Sensor Systems, Ltd."],["日本电气航空宇宙系统株式会社","NEC Aerospace Systems, Ltd."],["日本海洋联合株式会社","Japan Marine United Corporation"],["JMU防务系统株式会社","JMU Defense Systems Co., Ltd."],["防卫大学","National Defense Academy of Japan"],["日本宇宙航空研究开发机构","Japan Aerospace Exploration Agency"]]
+    },
+    {
+      "id":"MFA-2025-19","list":"外交部反制清单","issued":"2025-12-26","effective":"2025-12-26",
+      "url":"https://www.mfa.gov.cn/web/wjb_673085/zfxxgk_674865/gknrlb/fzcqdcs/202512/t20251226_11787617.shtml",
+      "measure":"有关财产冻结及交易合作限制","status":"待核对后续公告",
+      "entities":[["诺斯罗普·格鲁曼系统公司","Northrop Grumman Systems Corporation"],["L3哈里斯海事服务公司","L3Harris Maritime Services"],["波音密苏里州圣路易斯市分公司","Boeing in St. Louis"],["吉布斯与考克斯公司","Gibbs & Cox, Inc."],["先进声学概念有限责任公司","Advanced Acoustic Concepts"],["VSE公司","VSE Corporation"],["塞拉技术服务公司","Sierra Technical Services, Inc."],["红猫控股公司","Red Cat Holdings, Inc."],["蒂尔无人机公司","Teal Drones, Inc."],["侦察艇有限责任公司","ReconCraft"],["高点航空技术公司","High Point Aerotechnologies"],["伊庇鲁斯公司","Epirus, Inc."],["迪德罗恩公司","Dedrone Holdings Inc."],["I领域公司","Area-I"],["蓝力技术公司","Blue Force Technologies"],["潜航技术公司","Dive Technologies"],["万拓公司","Vantor"],["英特磊公司","Intelligent Epitaxy Technology, Inc."],["菱形力量公司","Rhombus Power Inc."],["拉撒路人工智能公司","Lazarus Enterprises Inc."]]
+    }
+  ]
+}

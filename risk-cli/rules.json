@@ -1,0 +1,19 @@
+{
+  "csl": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json",
+  "un": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+  "platformPolicy": "https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls",
+  "enterpriseDomains": {
+    "github.com": "GitHub",
+    "microsoft.com": "Microsoft",
+    "google.com": "Google",
+    "redhat.com": "Red Hat",
+    "huawei.com": "Huawei Technologies Co., Ltd."
+  },
+  "enterpriseDomainSources": {"huawei.com":"https://www.huawei.com/en/legal"},
+  "projectRules": [],
+  "projectHistory": [
+    {"repository":"tornadocash/tornado-core","date":"2022-08-08","summary":"美国财政部宣布对 Tornado Cash 实施制裁。","source":"https://home.treasury.gov/news/press-releases/jy0916"},
+    {"repository":"tornadocash/tornado-core","date":"2022-08","summary":"据源码归档维护者 Matthew Green 记录，公告发布后，GitHub 禁用了原项目组织及其仓库，原有源码入口一度无法访问。","source":"https://github.com/tornado-repositories"},
+    {"repository":"tornadocash/tornado-core","date":"2025-03-21","summary":"美国财政部宣布将 Tornado Cash 从制裁名单移除。","source":"https://home.treasury.gov/news/press-releases/sb0057"}
+  ]
+}
